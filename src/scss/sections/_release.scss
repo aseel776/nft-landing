@@ -1,0 +1,112 @@
+@use "../abstracts/variables" as colors;
+
+.release {
+  margin: 6rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+
+  .container {
+    display: grid;
+    border-radius: 0.5rem;
+
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+
+    &.orange {
+      background-color: colors.$orange;
+      grid-template-columns: 2fr 1fr;
+    }
+
+    &.green {
+      background-color: colors.$green;
+      grid-template-columns: 1fr 2fr;      
+    }
+
+    .content {
+      padding: 5rem 7rem;
+
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      gap: 2rem;
+
+      .title-container {
+        .title {
+          font-size: 2rem;
+        }
+      }
+
+      .description-container {
+        font-size: 1.3rem;
+
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+
+        .desc1 {
+          a {
+            color: colors.$background;
+            font-weight: bold;
+          }
+        }
+      }
+
+      button {
+        border: none;
+        background-color: transparent;
+
+        font-weight: bold;
+        font-size: 1.1rem;
+
+        cursor: pointer;
+
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+      }
+    }
+
+    .image-container {
+      img {
+        width: 15rem;
+        position: absolute;
+        bottom: -10%;
+      }
+    }
+    
+    .card-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .card-image{
+          img{
+            width: 17rem;
+          }
+        }
+    }
+
+    .ellipse {
+      width: 25rem;
+      height: 25rem;
+
+      filter: blur(125px);
+
+      position: absolute;
+      z-index: -1;
+
+      &.pink {
+        background-color: colors.$pink;
+        bottom: -20%;
+        right: -15%;
+      }
+
+      &.orange {
+        background-color: colors.$orange;
+        top: -20%;
+        left: -15%;
+      }
+    }
+  }
+}

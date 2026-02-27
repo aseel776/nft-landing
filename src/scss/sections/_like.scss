@@ -1,0 +1,37 @@
+@use "../abstracts/variables" as colors;
+
+.like{
+    margin: 6rem 0;
+
+    .container {
+        display: flex;
+        justify-content: space-around;
+        gap: 4rem;
+
+        .card-container{
+            padding: 3rem 4rem;
+
+            border-radius: 2rem;
+
+            background-color: colors.$accent-color2;
+
+            .content  {
+                margin-top: 2rem;
+                display: flex;
+                flex-direction: column;
+                gap: 2rem;
+
+                .title{
+                    font-size: 1.5rem;
+                    color: colors.$accent-color1;
+                }
+
+                .description{
+                    color: colors.$accent-color3;
+                    letter-spacing: 0.1rem;
+                    line-height: 1.3rem;
+                }
+            }
+        }
+    }
+}

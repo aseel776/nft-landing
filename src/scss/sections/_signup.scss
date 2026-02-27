@@ -1,0 +1,96 @@
+@use "../abstracts/variables" as colors;
+
+.sign-up {
+  margin: 5rem 0;
+  border-top: 2px solid colors.$accent-color3;
+  border-bottom: 2px solid colors.$accent-color3;
+
+  .container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+
+    position: relative;
+    overflow: hidden;
+
+    padding: 3rem 0;
+
+    .content {
+      margin: 1rem 4rem 5rem;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: start;
+      align-items: flex-start;
+      gap: 2rem;
+
+      color: colors.$accent-color3;
+
+      .sub-title {
+        font-size: 1.1rem;
+        color: colors.$pink;
+        text-transform: uppercase;
+        letter-spacing: 0.3rem;
+      }
+
+      .title {
+        font-size: 2rem;
+      }
+
+      button {
+        padding: 1rem 3rem;
+
+        border: 2px solid transparent;
+        border-radius: 2rem;
+
+        color: colors.$accent-color1;
+        font-weight: bold;
+
+        background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)),
+          linear-gradient(101deg, colors.$pink, colors.$orange);
+        background-origin: border-box;
+        background-clip: content-box, border-box;
+        box-shadow: 0 1000px 0 colors.$background inset;
+
+        cursor: pointer;
+
+        transition: 0.2s ease-in-out;
+
+        &:hover {
+          box-shadow: none;
+        }
+      }
+    }
+
+    .image-container {
+      img {
+        width: 10rem;
+        position: absolute;
+        z-index: 3;
+        bottom: 0;
+      }
+    }
+
+    .ellipse {
+      position: absolute;
+      z-index: 2;
+      width: 10rem;
+      height: 10rem;
+
+      border-radius: 50%;
+      filter: blur(100px);
+
+      &.pink {
+        background-color: colors.$pink;
+        bottom: 0%;
+        right: 25%;
+      }
+
+      &.orange {
+        background-color: colors.$orange;
+        bottom: 30%;
+        right: 15%;
+      }
+    }
+  }
+}

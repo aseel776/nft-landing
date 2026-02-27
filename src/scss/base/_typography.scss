@@ -1,0 +1,6 @@
+@use "../abstracts/variables";
+
+*{
+    font-family: variables.$font-family;
+    // color: variables.$accent-color1;
+}
